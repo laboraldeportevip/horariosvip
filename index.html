@@ -106,6 +106,69 @@ h1 span{color:var(--muted);font-weight:600;text-transform:capitalize}
 .none{color:var(--muted);font-size:13px}
 .closed{color:var(--hol);font-weight:600;font-size:13px}
 
+/* hoja "Tu horario" (copia del modelo en papel) */
+.sheet{--p-head:#162019;--p-cell:#f6f7f7;--p-cell-line:#d9dedc;--p-grey:#eceeed;--p-grey-ink:#8e9693;--p-num:#14201c;
+  --p-red:#e00000;--p-desc:#0000d0;--p-star:#e0661a;
+  --p-dv:#1f45d6;--p-dt:#7a1fc2;--p-sv:#d9480f;--p-ov:#0b7a3e;
+  font-family:Arial,"Helvetica Neue",Helvetica,system-ui,sans-serif;background:var(--surface);color:var(--p-num);
+  border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sheet{--p-cell:#1b2624;--p-cell-line:#2b3835;--p-grey:#243230;--p-grey-ink:#8fa09a;--p-num:#e4ebe8;--p-desc:#4d6bff}}
+:root[data-theme="dark"] .sheet{--p-cell:#1b2624;--p-cell-line:#2b3835;--p-grey:#243230;--p-grey-ink:#8fa09a;--p-num:#e4ebe8;--p-desc:#4d6bff}
+.sh-top{background:var(--p-head);color:#fff;padding:14px 22px 12px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:4px 16px}
+.sh-top .kick{display:block;color:#f2c230;font-weight:700;font-size:14px;letter-spacing:.02em;margin-bottom:2px}
+.sh-top .who-n{font-size:34px;font-weight:800;line-height:1.05;text-transform:uppercase}
+.sh-top .sh-m{font-size:28px;font-weight:800;text-transform:uppercase;line-height:1.1}
+.sh-body{padding:16px 22px 18px;display:flex;flex-direction:column;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border-radius:5px;padding:7px 13px;font-weight:700;font-size:16px;letter-spacing:.01em;line-height:1.2}
+.c-M{background:var(--k-M);color:#fff}.c-T{background:var(--k-T);color:#0d2633}.c-C{background:var(--k-C);color:#1a1a1a}
+.c-D{background:var(--p-desc);color:#fff}.c-V{background:var(--k-V);color:#fff}
+.tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.tiendas>b{font-size:12px;color:var(--muted);letter-spacing:.03em}
+.tiendas .tg{background:var(--p-grey);border-radius:5px;padding:4px 8px;font-size:24px}
+.tg{font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1;
+  -webkit-text-stroke:2px #fff;paint-order:stroke fill;text-shadow:0 0 1px currentColor,0 0 2px currentColor}
+.tg-dv{color:var(--p-dv)}.tg-dt{color:var(--p-dt)}.tg-sv{color:var(--p-sv)}.tg-ov{color:var(--p-ov)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px 6px}
+.grid .h{background:var(--p-head);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:5px 2px;text-transform:uppercase;margin-bottom:2px}
+.cell{background:var(--p-cell);border:1px solid var(--p-cell-line);border-radius:5px;min-height:150px;padding:6px 5px 5px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.cell.pad{background:transparent;border-color:transparent}
+.cell.today{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.cell .top{display:flex;justify-content:space-between;align-items:baseline;gap:4px;padding:0 3px}
+.cell .num{font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.star{color:var(--p-star);font-weight:700;font-size:12.5px;white-space:nowrap}
+.cell .fill{flex:1;display:flex;flex-direction:column;gap:5px;min-height:0}
+.blk{border-radius:5px;padding:7px 8px;display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.blk .t1{font-weight:800;font-size:15px;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blk .t2{font-weight:700;font-size:12.5px}
+.blk .tg{font-size:16px;margin-top:auto;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.blk.C{background:var(--k-C);color:#1a1a1a}.blk.C .t1{font-size:19px}
+.blk.M{background:var(--k-M);color:#fff}.blk.M .t1,.blk.T .t1{font-size:14px;white-space:normal;letter-spacing:-.01em}.blk.T{background:var(--k-T);color:#0d2633}
+.blk.V{background:var(--k-V);color:#fff;justify-content:center;align-items:center}
+.blk.X{background:var(--p-red);color:#fff;justify-content:center;align-items:center;text-align:center}
+.blk.X .t1{font-size:21px}.blk.X .t2{font-weight:400;font-size:12px}
+.blk.g{background:var(--p-grey);color:var(--p-grey-ink);justify-content:center;align-items:center;flex:1}
+.blk.g .t1{font-size:13.5px;font-weight:700}
+.big-off{flex:1;display:grid;place-items:center;color:var(--p-grey-ink);font-weight:800;font-size:19px;text-transform:uppercase;text-align:center}
+.sh-foot{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.sh-foot .tot{font-weight:700}
+.sh-foot small{color:var(--muted);font-size:12px}
+.cell .top .dw{display:none;font-size:11px;font-weight:700;text-transform:uppercase;color:var(--muted)}
+/* en móvil: un día por fila con los mismos bloques */
+@media (max-width:720px){
+  .sh-top{padding:12px 16px}.sh-top .who-n{font-size:28px}.sh-top .sh-m{font-size:20px}
+  .sh-body{padding:14px 12px 16px}
+  .chip{font-size:13px;padding:6px 9px}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .grid .h,.cell.pad{display:none}
+  .cell{min-height:0;flex-direction:row;align-items:stretch;gap:8px}
+  .cell .top{flex-direction:column;align-items:flex-start;width:58px;flex:none;padding:2px 2px}
+  .cell .top .dw{display:block}
+  .cell .fill{flex-direction:row}
+  .blk{min-height:54px}
+  .big-off{min-height:40px;font-size:15px;place-items:center start;padding-left:4px}
+}
+
 .note{color:var(--muted);font-size:13px;max-width:70ch;margin:0}
 .err{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
 @media (prefers-reduced-motion:no-preference){.day,.row{transition:background .15s}}
@@ -128,14 +191,24 @@ h1 span{color:var(--muted);font-weight:600;text-transform:capitalize}
   <section id="v-me" style="display:flex;flex-direction:column;gap:14px">
     <div class="pick" id="pick" aria-label="Elige tu nombre"></div>
     <div class="summary" id="sum"></div>
-    <div class="legend">
-      <span><span class="k k-M">M</span>Mañana 10–14</span>
-      <span><span class="k k-T">T</span>Tarde 17–21</span>
-      <span><span class="k k-C">C</span>Completo</span>
-      <span><span class="k k-V">V</span>Vacaciones</span>
-    </div>
-    <div class="cal" id="cal"></div>
-    <div class="list" id="list"></div>
+    <article class="sheet" id="sheet" hidden>
+      <div class="sh-top">
+        <div><span class="kick">GRUPO VIP · TU HORARIO</span><span class="who-n" id="shName"></span></div>
+        <span class="sh-m" id="shMonth"></span>
+      </div>
+      <div class="sh-body">
+        <div class="chips">
+          <span class="chip c-M">MAÑANA&nbsp; 10–14</span>
+          <span class="chip c-T">TARDE&nbsp; 17–21</span>
+          <span class="chip c-C">COMPLETO&nbsp; 10–14 y 17–21</span>
+          <span class="chip c-D">DESCANSO</span>
+          <span class="chip c-V">VACACIONES</span>
+        </div>
+        <div class="tiendas" id="shStores"></div>
+        <div class="grid" id="cal"></div>
+        <div class="sh-foot" id="shFoot"></div>
+      </div>
+    </article>
   </section>
 
   <section id="v-st" hidden style="flex-direction:column;gap:14px">
@@ -174,26 +247,46 @@ h1 span{color:var(--muted);font-weight:600;text-transform:capitalize}
   function renderPick(){
     $('pick').innerHTML=D.people.map(p=>`<button data-id="${p.id}" aria-pressed="${p.id===me}">${esc(p.name)}</button>`).join('');
   }
+  // nombre corto de cada tienda en la hoja y en el total
+  const TAG={dv:'Deporte VIP',sv:'Street VIP',ov:'Outlet VIP',dt:'Tomelloso'};
+  const TOT={dv:'DEPORTE VIP Alcázar',sv:'STREET VIP',ov:'OUTLET VIP',dt:'TOMELLOSO'};
+  const tag=s=>`<span class="tg tg-${s}">${esc(TAG[s]||D.stores[s].short)}</span>`;
+  const half=n=>{const w=Math.floor(n),f=n-w>0;return (w||!f?String(w):'')+(f?'½':'')};
   function renderMe(){
     renderPick();
     const p=D.people.find(x=>x.id===me);
-    if(!p){$('sum').innerHTML='<span>Elige tu nombre para ver tu horario.</span>';$('cal').innerHTML='';$('list').innerHTML='';return}
-    let h=0,dias=0,vac=0;
-    for(const x of p.days){if(x.shifts){dias++;for(const s of x.shifts)h+=HRS[s.t]||0}else if(x.off==='Vacaciones')vac++}
-    $('sum').innerHTML=`<div><b>${dias}</b> <span>días de trabajo</span></div><div><b>${h}</b> <span>horas en tienda</span></div>${vac?`<div><b>${vac}</b> <span>días de vacaciones</span></div>`:''}`;
-    // calendario lunes-domingo
-    const first=(dowOf(1)+6)%7;let c=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(x=>`<div class="h">${x}</div>`).join('');
-    for(let i=0;i<first;i++)c+='<div class="day pad" aria-hidden="true"></div>';
+    if(!p){$('sum').style.display='';$('sum').innerHTML='<span>Elige tu nombre para ver tu horario.</span>';$('sheet').hidden=true;return}
+    $('sum').style.display='none';$('sheet').hidden=false;
+    const[y,m]=D.ym.split('-').map(Number);
+    $('shName').textContent=p.name;$('shMonth').textContent=MESES[m-1]+' '+y;
+    // tiendas del mes, días por tienda (½ si es solo mañana o tarde) y horas
+    const cnt={},locs=new Set();let h=0;
+    for(const x of p.days)for(const s of (x.shifts||[])){cnt[s.s]=(cnt[s.s]||0)+(s.t==='C'?1:.5);h+=HRS[s.t]||0;locs.add(D.stores[s.s].loc)}
+    const used=['dv','sv','ov','dt'].filter(s=>cnt[s]);
+    $('shStores').innerHTML=used.length?'<b>TIENDAS:</b>'+used.map(tag).join(''):'';
+    const L=locs.size?[...locs]:['alc','tom'];
+    const fl=d=>{const f=D.days[d]||{};let cl=null,op=false;for(const l of L){const v=f[l];if(!v)continue;if(/^Abre/.test(v))op=true;else if(!cl)cl=v.replace(/^Cerrado:\s*/,'')}return{cl,op}};
+    let c=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'].map(x=>`<div class="h">${x}</div>`).join('');
+    const first=(dowOf(1)+6)%7;
+    for(let i=0;i<first;i++)c+='<div class="cell pad" aria-hidden="true"></div>';
     for(const x of p.days){
-      const work=!!x.shifts;const cls=['day',work?'':'off',isToday(x.d)?'today':''].join(' ');
-      const body=work?x.shifts.map(shiftHtml).join(''):x.off==='Vacaciones'?'<span class="vac">Vacaciones</span>':`<span class="off-l">${esc(x.off||'Libre')}</span>`;
-      c+=`<div class="${cls}"><div class="n">${x.d}<small>${DOW[dowOf(x.d)]}</small></div>${body}${flagHtml(x.d)}</div>`;
+      const dw=dowOf(x.d),{cl,op}=fl(x.d);let body='';
+      if(x.shifts&&x.shifts.length){
+        const by={};for(const s of x.shifts)by[s.t]=s;
+        if(by.C)body=`<div class="blk C"><span class="t1">Completo</span><span class="t2">10–14 y 17–21</span>${tag(by.C.s)}</div>`
+          +(x.shifts.length>1?x.shifts.filter(s=>s!==by.C).map(s=>`<div class="blk ${s.t}"><span class="t1">${s.t==='M'?'Mañana 10–14':'Tarde 17–21'}</span>${tag(s.s)}</div>`).join(''):'');
+        else body=(by.M?`<div class="blk M"><span class="t1">Mañana&nbsp; 10–14</span>${tag(by.M.s)}</div>`:'<div class="blk g"><span class="t1">MAÑANA · LIBRE</span></div>')
+          +(by.T?`<div class="blk T"><span class="t1">Tarde&nbsp; 17–21</span>${tag(by.T.s)}</div>`:'<div class="blk g"><span class="t1">TARDE · LIBRE</span></div>');
+      }else if(x.off==='Vacaciones')body='<div class="blk V"><span class="t1">Vacaciones</span></div>';
+      else if(!('off' in x))body='';                    // fuera de contrato
+      else if(cl)body=`<div class="blk X"><span class="t1">CERRADO</span><span class="t2">${esc(cl)}</span></div>`;
+      else if(dw===0&&!op)body='<div class="big-off">Domingo</div>';
+      else body=`<div class="big-off">${esc(x.off||'Libre')}</div>`;
+      c+=`<div class="cell ${isToday(x.d)?'today':''}"><div class="top"><span class="num">${x.d}</span><span class="dw">${DOW[dw]}</span>${op?'<span class="star">★ ABIERTO</span>':''}</div><div class="fill">${body}</div></div>`;
     }
     $('cal').innerHTML=c;
-    $('list').innerHTML=p.days.map(x=>{
-      const work=!!x.shifts;
-      const body=work?x.shifts.map(shiftHtml).join(''):x.off==='Vacaciones'?'<span class="vac" style="align-self:flex-start;font-size:12px;font-weight:700;border-radius:3px;padding:1px 6px;background:var(--k-V);color:var(--k-V-ink)">Vacaciones</span>':`<span class="none">${esc(x.off||'Libre')}</span>`;
-      return`<div class="row ${work?'':'off'} ${isToday(x.d)?'today':''}"><div class="dd">${x.d}<small>${DOWL[dowOf(x.d)]}</small></div><div class="what">${body}${flagHtml(x.d)}</div></div>`}).join('');
+    $('shFoot').innerHTML=(used.length?`<div class="tot">${used.map(s=>`${TOT[s]}: ${half(cnt[s])} ${cnt[s]===1?'día':'días'}`).join(' &nbsp;·&nbsp; ')}</div>`:'')
+      +`<div>Horas del mes: ${h} h</div><small>★ ABIERTO = domingo o festivo que se abre (cuenta como festivo trabajado). Cualquier cambio, pídelo por correo.</small>`;
   }
   function renderStores(){
     const n=D.people[0]?D.people[0].days.length:30;
