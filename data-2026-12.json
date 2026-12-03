@@ -1,6 +1,6 @@
 {
  "ym": "2026-12",
- "updated": "2026-12-01T00:20+00:00",
+ "updated": "2026-12-03T09:20+00:00",
  "stores": {
   "dv": {
    "name": "Deporte VIP Alcázar",
@@ -2312,30 +2312,15 @@
     },
     {
      "d": 15,
-     "shifts": [
-      {
-       "s": "sv",
-       "t": "C"
-      }
-     ]
+     "off": "Libre"
     },
     {
      "d": 16,
-     "shifts": [
-      {
-       "s": "sv",
-       "t": "C"
-      }
-     ]
+     "off": "Libre"
     },
     {
      "d": 17,
-     "shifts": [
-      {
-       "s": "sv",
-       "t": "C"
-      }
-     ]
+     "off": "Libre"
     },
     {
      "d": 18,
