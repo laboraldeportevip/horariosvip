@@ -1,6 +1,6 @@
 {
  "ym": "2026-12",
- "updated": "2026-12-04T10:47+00:00",
+ "updated": "2026-12-04T10:57+00:00",
  "stores": {
   "dv": {
    "name": "Deporte VIP Alcázar",
@@ -2898,151 +2898,6 @@
    ]
   },
   {
-   "id": "3wf4p31cvpuu",
-   "name": "Apoyo 2",
-   "days": [
-    {
-     "d": 1,
-     "off": "Libre"
-    },
-    {
-     "d": 2,
-     "off": "Libre"
-    },
-    {
-     "d": 3,
-     "off": "Libre"
-    },
-    {
-     "d": 4,
-     "off": "Libre"
-    },
-    {
-     "d": 5,
-     "off": "Libre"
-    },
-    {
-     "d": 6,
-     "off": "Libre"
-    },
-    {
-     "d": 7,
-     "off": "Libre"
-    },
-    {
-     "d": 8,
-     "off": "Libre"
-    },
-    {
-     "d": 9,
-     "off": "Libre"
-    },
-    {
-     "d": 10,
-     "off": "Libre"
-    },
-    {
-     "d": 11,
-     "shifts": [
-      {
-       "s": "dv",
-       "t": "T"
-      }
-     ]
-    },
-    {
-     "d": 12,
-     "off": "Libre"
-    },
-    {
-     "d": 13,
-     "off": "Libre"
-    },
-    {
-     "d": 14,
-     "off": "Libre"
-    },
-    {
-     "d": 15,
-     "off": "Libre"
-    },
-    {
-     "d": 16,
-     "off": "Libre"
-    },
-    {
-     "d": 17,
-     "off": "Libre"
-    },
-    {
-     "d": 18,
-     "off": "Libre"
-    },
-    {
-     "d": 19,
-     "off": "Libre"
-    },
-    {
-     "d": 20,
-     "off": "Libre"
-    },
-    {
-     "d": 21,
-     "off": "Libre"
-    },
-    {
-     "d": 22,
-     "off": "Libre"
-    },
-    {
-     "d": 23,
-     "off": "Libre"
-    },
-    {
-     "d": 24,
-     "off": "Libre"
-    },
-    {
-     "d": 25,
-     "off": "Libre"
-    },
-    {
-     "d": 26,
-     "shifts": [
-      {
-       "s": "sv",
-       "t": "M"
-      }
-     ]
-    },
-    {
-     "d": 27,
-     "off": "Libre"
-    },
-    {
-     "d": 28,
-     "off": "Libre"
-    },
-    {
-     "d": 29,
-     "off": "Libre"
-    },
-    {
-     "d": 30,
-     "shifts": [
-      {
-       "s": "dv",
-       "t": "T"
-      }
-     ]
-    },
-    {
-     "d": 31,
-     "off": "Libre"
-    }
-   ]
-  },
-  {
    "id": "ydoz0didug3q",
    "name": "Aroa",
    "days": [
@@ -3474,6 +3329,151 @@
        "t": "M"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "3wf4p31cvpuu",
+   "name": "Miguel",
+   "days": [
+    {
+     "d": 1,
+     "off": "Libre"
+    },
+    {
+     "d": 2,
+     "off": "Libre"
+    },
+    {
+     "d": 3,
+     "off": "Libre"
+    },
+    {
+     "d": 4,
+     "off": "Libre"
+    },
+    {
+     "d": 5,
+     "off": "Libre"
+    },
+    {
+     "d": 6,
+     "off": "Libre"
+    },
+    {
+     "d": 7,
+     "off": "Libre"
+    },
+    {
+     "d": 8,
+     "off": "Libre"
+    },
+    {
+     "d": 9,
+     "off": "Libre"
+    },
+    {
+     "d": 10,
+     "off": "Libre"
+    },
+    {
+     "d": 11,
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
+    },
+    {
+     "d": 12,
+     "off": "Libre"
+    },
+    {
+     "d": 13,
+     "off": "Libre"
+    },
+    {
+     "d": 14,
+     "off": "Libre"
+    },
+    {
+     "d": 15,
+     "off": "Libre"
+    },
+    {
+     "d": 16,
+     "off": "Libre"
+    },
+    {
+     "d": 17,
+     "off": "Libre"
+    },
+    {
+     "d": 18,
+     "off": "Libre"
+    },
+    {
+     "d": 19,
+     "off": "Libre"
+    },
+    {
+     "d": 20,
+     "off": "Libre"
+    },
+    {
+     "d": 21,
+     "off": "Libre"
+    },
+    {
+     "d": 22,
+     "off": "Libre"
+    },
+    {
+     "d": 23,
+     "off": "Libre"
+    },
+    {
+     "d": 24,
+     "off": "Libre"
+    },
+    {
+     "d": 25,
+     "off": "Libre"
+    },
+    {
+     "d": 26,
+     "shifts": [
+      {
+       "s": "sv",
+       "t": "M"
+      }
+     ]
+    },
+    {
+     "d": 27,
+     "off": "Libre"
+    },
+    {
+     "d": 28,
+     "off": "Libre"
+    },
+    {
+     "d": 29,
+     "off": "Libre"
+    },
+    {
+     "d": 30,
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
+    },
+    {
+     "d": 31,
+     "off": "Libre"
     }
    ]
   }
