@@ -1,6 +1,6 @@
 {
  "ym": "2026-12",
- "updated": "2026-12-04T10:45+00:00",
+ "updated": "2026-12-04T10:47+00:00",
  "stores": {
   "dv": {
    "name": "Deporte VIP Alcázar",
@@ -32,10 +32,6 @@
   "8": {
    "alc": "Cerrado: Inmaculada",
    "tom": "Cerrado: Inmaculada"
-  },
-  "13": {
-   "alc": "Abre (domingo de apertura)",
-   "tom": "Abre (domingo de apertura)"
   },
   "20": {
    "alc": "Abre (domingo de apertura)",
@@ -780,7 +776,7 @@
      "d": 17,
      "shifts": [
       {
-       "s": "dv",
+       "s": "sv",
        "t": "C"
       }
      ]
