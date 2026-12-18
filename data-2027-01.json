@@ -1,6 +1,6 @@
 {
  "ym": "2027-01",
- "updated": "2026-12-18T08:46+00:00",
+ "updated": "2026-12-18T08:49+00:00",
  "stores": {
   "dv": {
    "name": "Deporte VIP Alcázar",
@@ -2028,11 +2028,21 @@
     },
     {
      "d": 7,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
     },
     {
      "d": 8,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
     },
     {
      "d": 9,
@@ -2044,7 +2054,12 @@
     },
     {
      "d": 11,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
     },
     {
      "d": 12,
@@ -2052,79 +2067,84 @@
     },
     {
      "d": 13,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
     },
     {
      "d": 14,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "T"
+      }
+     ]
     },
     {
      "d": 15,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "M"
+      }
+     ]
     },
     {
      "d": 16,
-     "off": "Libre"
+     "shifts": [
+      {
+       "s": "dv",
+       "t": "M"
+      }
+     ]
     },
     {
-     "d": 17,
-     "off": "Libre"
+     "d": 17
     },
     {
-     "d": 18,
-     "off": "Libre"
+     "d": 18
     },
     {
-     "d": 19,
-     "off": "Libre"
+     "d": 19
     },
     {
-     "d": 20,
-     "off": "Libre"
+     "d": 20
     },
     {
-     "d": 21,
-     "off": "Libre"
+     "d": 21
     },
     {
-     "d": 22,
-     "off": "Libre"
+     "d": 22
     },
     {
-     "d": 23,
-     "off": "Libre"
+     "d": 23
     },
     {
-     "d": 24,
-     "off": "Libre"
+     "d": 24
     },
     {
-     "d": 25,
-     "off": "Libre"
+     "d": 25
     },
     {
-     "d": 26,
-     "off": "Libre"
+     "d": 26
     },
     {
-     "d": 27,
-     "off": "Libre"
+     "d": 27
     },
     {
-     "d": 28,
-     "off": "Libre"
+     "d": 28
     },
     {
-     "d": 29,
-     "off": "Libre"
+     "d": 29
     },
     {
-     "d": 30,
-     "off": "Libre"
+     "d": 30
     },
     {
-     "d": 31,
-     "off": "Libre"
+     "d": 31
     }
    ]
   },
