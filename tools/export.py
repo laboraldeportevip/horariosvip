@@ -117,6 +117,13 @@ def main(base, ym, out):
             elif ab and ab.get("c") == "V":
                 any_entry = True
                 days.append({"d": d, "off": "Vacaciones"})
+            elif redes and ab and ab.get("h") and not closed(STORES[w.get("base", "dv")]["loc"], d):
+                # media jornada libre: la otra media sigue siendo de redes
+                days.append({"d": d, "off": "Redes / grabación (" + ("tarde" if ab["h"] == "M" else "mañana") + ")"})
+            elif (w.get("soloRedes") or {}).get("desde") and iso(d) >= w["soloRedes"]["desde"]:
+                # solo redes: mañanas de lunes a viernes
+                lv = dow(d) in (1, 2, 3, 4, 5) and not ab and not closed(STORES[w.get("base", "dv")]["loc"], d)
+                days.append({"d": d, "off": "Redes / grabación (mañana)" if lv else "Libre"})
             elif redes and not ab and dow(d) != 0 and not closed(STORES[w.get("base", "dv")]["loc"], d):
                 # parte de su jornada es redes/grabación (p. ej. Yisus): ese día no es libre
                 days.append({"d": d, "off": "Redes / grabación"})
